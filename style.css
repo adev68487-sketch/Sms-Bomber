@@ -1,0 +1,44 @@
+body {
+  background: #eee;
+  background: #1e1e1e;
+  margin: auto;
+}
+
+form {
+  max-width: 600px;
+  width: 100%;
+  margin: 3rem auto;
+  background: #fff;
+  padding: 1rem 2rem;
+  border-radius: 7px;
+}
+
+label {
+  display: block;
+  margin: 10px 0 0 0;
+}
+
+.stats {
+  margin-top: 10px;
+}
+.stats ul {
+  list-style: none;
+  padding: 0;
+}
+.stats li {
+  display: inline;
+  margin-right: 0.5rem;
+  color: #999;
+}
+.stats li span {
+  color: #000;
+}
+
+.btn-primary {
+  background-color: #e94bbf;
+  border-color: #e94bbf;
+}
+.btn-primary:hover {
+  background-color: #bf2295;
+  border-color: #bf2295;
+}
